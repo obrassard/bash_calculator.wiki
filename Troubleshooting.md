@@ -1,4 +1,3 @@
-# Troubleshooting
 If the command doesn't execute please follow these steps:
 
 A. Make sure you copied one of the file in a location recorded in your $PATH
