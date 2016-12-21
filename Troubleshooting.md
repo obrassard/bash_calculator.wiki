@@ -26,6 +26,6 @@ cd [path/to/the/file]
 chmod 755 calcul
 ```
 
-**D.** Make sure you enter the command correctly or you don't renamed the file, otherwise you must enter the new name of the file instead of _calcul_
+**D.** Make sure you enter the command correctly or you don't renamed the file, otherwise you must enter the new name of the file instead of _calcul_ when you use it in terminal.
 
 **E.** If you tried all of the above and it still doesn't work please [create an issue](https://github.com/obrassard/bash_calculator/issues/new) with explications and details.
